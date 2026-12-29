@@ -1,0 +1,16 @@
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# dbt generated files
+logs/
+finopsflow_dbt/target/
+finopsflow_dbt/dbt_packages/
